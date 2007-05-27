@@ -4,8 +4,8 @@
 <glade-interface>
 
 <widget class="GtkWindow" id="main_wdinow">
-  <property name="width_request">515</property>
-  <property name="height_request">238</property>
+  <property name="width_request">530</property>
+  <property name="height_request">250</property>
   <property name="visible">True</property>
   <property name="title" translatable="yes">Mac-on-Linux</property>
   <property name="type">GTK_WINDOW_TOPLEVEL</property>
@@ -49,7 +49,7 @@
 		  <property name="spacing">0</property>
 
 		  <child>
-		    <widget class="GtkImage" id="image13">
+		    <widget class="GtkImage" id="mol_sidebar_images">
 		      <property name="visible">True</property>
 		      <property name="pixbuf">images/mol_a_big.png</property>
 		      <property name="xalign">0.5</property>
@@ -200,7 +200,7 @@
 	      <property name="can_focus">True</property>
 	      <property name="relief">GTK_RELIEF_NORMAL</property>
 	      <property name="focus_on_click">True</property>
-	      <signal name="clicked" handler="on_add_os_b_clicked" last_modification_time="Sun, 29 Apr 2007 23:41:27 GMT"/>
+	      <signal name="clicked" handler="on_add_os_b_clicked" last_modification_time="Wed, 16 May 2007 14:59:51 GMT"/>
 
 	      <child>
 		<widget class="GtkAlignment" id="alignment7">
@@ -441,17 +441,18 @@
 </widget>
 
 <widget class="GtkWindow" id="info_window">
+  <property name="width_request">200</property>
   <property name="title" translatable="yes">About Mac-on-Linux</property>
   <property name="type">GTK_WINDOW_TOPLEVEL</property>
   <property name="window_position">GTK_WIN_POS_CENTER</property>
   <property name="modal">False</property>
-  <property name="resizable">True</property>
+  <property name="resizable">False</property>
   <property name="destroy_with_parent">False</property>
   <property name="icon_name">gtk-dialog-info</property>
   <property name="decorated">True</property>
   <property name="skip_taskbar_hint">False</property>
   <property name="skip_pager_hint">False</property>
-  <property name="type_hint">GDK_WINDOW_TYPE_HINT_NORMAL</property>
+  <property name="type_hint">GDK_WINDOW_TYPE_HINT_DIALOG</property>
   <property name="gravity">GDK_GRAVITY_NORTH_WEST</property>
   <property name="focus_on_map">True</property>
   <property name="urgency_hint">False</property>
@@ -480,13 +481,16 @@
       </child>
 
       <child>
-	<widget class="GtkLabel" id="mol_info_title">
+	<widget class="GtkLabel" id="trademarks">
+	  <property name="width_request">200</property>
 	  <property name="visible">True</property>
-	  <property name="label" translatable="yes">Mac-On-Linux 0.9.73_pre1</property>
+	  <property name="label" translatable="yes">Mac-on-Linux 0.9.73_pre1
+
+Linux is a registered trademark of Linus Torvalds.  Mac OS and Mac OS X are registered trademarks of Apple Inc.</property>
 	  <property name="use_underline">False</property>
 	  <property name="use_markup">False</property>
-	  <property name="justify">GTK_JUSTIFY_LEFT</property>
-	  <property name="wrap">False</property>
+	  <property name="justify">GTK_JUSTIFY_CENTER</property>
+	  <property name="wrap">True</property>
 	  <property name="selectable">False</property>
 	  <property name="xalign">0.5</property>
 	  <property name="yalign">0.5</property>
@@ -505,23 +509,22 @@
       </child>
 
       <child>
-	<widget class="GtkLabel" id="trademarks">
+	<widget class="GtkHButtonBox" id="hbuttonbox2">
 	  <property name="visible">True</property>
-	  <property name="label" translatable="yes">
-Linux is a registered trademark of Linus Torvalds.  Mac OS and Mac OS X are registered trademarks of Apple Inc.</property>
-	  <property name="use_underline">False</property>
-	  <property name="use_markup">False</property>
-	  <property name="justify">GTK_JUSTIFY_CENTER</property>
-	  <property name="wrap">True</property>
-	  <property name="selectable">False</property>
-	  <property name="xalign">0.5</property>
-	  <property name="yalign">0.5</property>
-	  <property name="xpad">0</property>
-	  <property name="ypad">0</property>
-	  <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
-	  <property name="width_chars">-1</property>
-	  <property name="single_line_mode">False</property>
-	  <property name="angle">0</property>
+	  <property name="layout_style">GTK_BUTTONBOX_DEFAULT_STYLE</property>
+	  <property name="spacing">0</property>
+
+	  <child>
+	    <widget class="GtkButton" id="mol_info_ok">
+	      <property name="visible">True</property>
+	      <property name="can_focus">True</property>
+	      <property name="label">gtk-ok</property>
+	      <property name="use_stock">True</property>
+	      <property name="relief">GTK_RELIEF_NORMAL</property>
+	      <property name="focus_on_click">True</property>
+	      <signal name="clicked" handler="on_mol_info_ok_clicked" last_modification_time="Wed, 16 May 2007 15:13:24 GMT"/>
+	    </widget>
+	  </child>
 	</widget>
 	<packing>
 	  <property name="padding">2</property>
