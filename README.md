@@ -27,7 +27,7 @@ The CVS vendor import survives as `INITIAL_IMPORT_VENDOR_TAG`. The original SVN 
 
 ## Release snapshots
 
-Tags under `snapshot/` identify independent snapshots of recovered source tarballs. Each snapshot commit records the archive name and SHA-256 digest.
+Tags under `snapshot/` identify independent snapshots of recovered source tarballs. Each snapshot commit records the original archive name and SHA-256 digest. The Git history omits the prebuilt BootX executable from the SVN import and the `0.9.71_pre8` and `0.9.71` snapshots.
 
 | Snapshot versions | Source |
 | --- | --- |
