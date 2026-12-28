@@ -42,4 +42,4 @@ The original mailing lists and trackers are available on SourceForge. The Waybac
 
 ## Licensing
 
-See [COPYING](COPYING) for the GNU General Public License version 2, [BootX's license](bootx/APPLE_LICENSE) for that component, and the notices in the source files for contributor and component details.
+See [COPYING](COPYING) for the GNU General Public License version 2, the [BootX source notice](bootx/SOURCE-NOTICE.md) for source availability, and the individual source files for copyright and license terms.
